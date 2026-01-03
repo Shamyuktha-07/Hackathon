@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GlobeTrotter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>GlobeTrotter</header>
+
+<!-- SCREEN 1 LOGIN -->
+<section class="screen active" id="login">
+  <div class="card">
+    <div class="photo">Photo</div>
+    <input placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="go('landing')">Login</button>
+  </div>
+</section>
+
+<!-- SCREEN 2 REGISTER -->
+<section class="screen" id="register">
+  <div class="card large">
+    <div class="photo">Photo</div>
+    <input placeholder="First Name">
+    <input placeholder="Last Name">
+    <input placeholder="Email Address">
+    <input placeholder="Phone Number">
+    <input placeholder="City">
+    <input placeholder="Country">
+    <textarea placeholder="Additional Information"></textarea>
+    <button onclick="go('login')">Register User</button>
+  </div>
+</section>
+
+<!-- SCREEN 3 LANDING -->
+<section class="screen" id="landing">
+  <h2>Banner Image</h2>
+  <div class="row">
+    <div class="box">Top Region</div>
+    <div class="box">Top Region</div>
+    <div class="box">Top Region</div>
+  </div>
+  <h3>Previous Trips</h3>
+  <div class="row">
+    <div class="box">Trip</div>
+    <div class="box">Trip</div>
+  </div>
+  <button onclick="go('createTrip')">+ Plan a Trip</button>
+</section>
+
+<!-- SCREEN 4 CREATE TRIP -->
+<section class="screen" id="createTrip">
+  <h2>Plan a New Trip</h2>
+  <input placeholder="Select Place">
+  <input placeholder="Start Date">
+  <input placeholder="End Date">
+  <div class="row">
+    <div class="box">Suggestion</div>
+    <div class="box">Suggestion</div>
+  </div>
+  <button onclick="go('buildItinerary')">Next</button>
+</section>
+
+<!-- SCREEN 5 BUILD ITINERARY -->
+<section class="screen" id="buildItinerary">
+  <h2>Build Itinerary</h2>
+  <div class="section">
+    <p>Section 1</p>
+    <input placeholder="Date Range">
+    <input placeholder="Budget">
+  </div>
+  <div class="section">
+    <p>Section 2</p>
+    <input placeholder="Date Range">
+    <input placeholder="Budget">
+  </div>
+  <button>+ Add another section</button>
+</section>
+
+<!-- SCREEN 6 USER TRIPS -->
+<section class="screen" id="trips">
+  <h2>User Trip Listing</h2>
+  <div class="box">Ongoing Trip</div>
+  <div class="box">Upcoming Trip</div>
+  <div class="box">Completed Trip</div>
+</section>
+
+<!-- SCREEN 7 PROFILE -->
+<section class="screen" id="profile">
+  <div class="photo">User</div>
+  <p>User Details</p>
+  <h3>Preplanned Trips</h3>
+  <div class="row">
+    <div class="box">View</div>
+    <div class="box">View</div>
+  </div>
+</section>
+
+<!-- SCREEN 8 SEARCH -->
+<section class="screen" id="search">
+  <h2>Activity / City Search</h2>
+  <input placeholder="Search...">
+  <div class="list">
+    <div class="box">Option</div>
+    <div class="box">Option</div>
+    <div class="box">Option</div>
+  </div>
+</section>
+
+<!-- SCREEN 9 ITINERARY VIEW -->
+<section class="screen" id="itinerary">
+  <h2>Itinerary View</h2>
+  <div class="row">
+    <div class="box">Activity</div>
+    <div class="box">Expense</div>
+  </div>
+</section>
+
+<!-- SCREEN 10 COMMUNITY -->
+<section class="screen" id="community">
+  <h2>Community Tab</h2>
+  <div class="box">Post</div>
+  <div class="box">Post</div>
+</section>
+
+<!-- SCREEN 11 CALENDAR -->
+<section class="screen" id="calendar">
+  <h2>Calendar View - January 2024</h2>
+  <div class="calendar">
+    <div>1</div><div>2</div><div>3</div><div>4</div>
+  </div>
+</section>
+
+<!-- SCREEN 12 ADMIN -->
+<section class="screen" id="admin">
+  <h2>Admin Panel</h2>
+  <div class="chart">Analytics</div>
+</section>
+
+<!-- SCREEN 13 LOGOUT -->
+<section class="screen" id="logout">
+  <h2>Are you sure you want to logout?</h2>
+  <button onclick="go('login')">Yes</button>
+  <button onclick="go('landing')">Cancel</button>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
